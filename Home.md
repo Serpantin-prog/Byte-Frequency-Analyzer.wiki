@@ -41,7 +41,6 @@
 ![5472270029027404739](https://github.com/user-attachments/assets/ff3d6944-a633-4951-a2ae-3792664a9f60)
 ---
 
-Ссылки  
-- [ТЗ проекта (SRS)](Лр1_ГД_ПИ-23а_Телинен_Р.А.docx)  
+Ссылки
 - [User Stories](Лр2_ГД_ПИ-23а_Телинен_Р.А.docx)  
-[Лр1, ГД, ПИ-23а,Телинен Р. А.docx](https://github.com/user-attachments/files/19740679/1.-23.docx)
+- [Лр1, ГД, ПИ-23а,Телинен Р. А.docx](https://github.com/user-attachments/files/19740679/1.-23.docx)
